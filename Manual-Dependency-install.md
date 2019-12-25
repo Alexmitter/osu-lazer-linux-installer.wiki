@@ -1,7 +1,6 @@
 ### Dependencies needed:
 
-dotnet core sdk 2.1 or 2.1
-
+dotnet core sdk 3.1
 libgbm-dev 
 
 libglfw3-dev 
