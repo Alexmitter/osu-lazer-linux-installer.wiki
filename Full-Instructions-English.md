@@ -1,6 +1,6 @@
 ## Instructions (for Ubuntu/Debian)
 
-- Install .NET Core SDK 2.2: https://dotnet.microsoft.com/download
+- Install .NET Core SDK 3.1: https://dotnet.microsoft.com/download
 - Install dependencies: 
 `sudo apt install git dialog libglfw3-dev libgles2-mesa-dev`
 - Clone this repository: 
